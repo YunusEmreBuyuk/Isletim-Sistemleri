@@ -1,0 +1,14 @@
+// Ek sınama: saf tüketicisi olmayan döngü. Güvenli kilit kipinde bile iki
+// tampon dolunca iş parçacıkları birbirini bekler (haberleşme kilitlenmesi).
+A[2]
+B[2]
+t:10
+recovery:off
+
+P1>A
+A>C1>B
+B>C2>A
+
+P1:1
+C1:5
+C2:5

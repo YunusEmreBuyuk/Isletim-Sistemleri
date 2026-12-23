@@ -1,0 +1,20 @@
+[   0.0003] Başlıyor: configs/deney1_dusuk_yuk.txt (4 iş parçacığı, 1 tampon, 60 sn, kilit=güvenli, kurtarma=açık)
+[  60.0231] =============== PERFORMANS ÖZETİ: deney1_dusuk_yuk.txt ===============
+[  60.0231] Süre: 60.01 sn
+[  60.0231] İplik  üretti tüketti  bloke#   kilit(ms)    dolu(ms)    boş(ms) kurban
+[  60.0231] P1        4471        0     139        3.2       85.6        0.0      0
+[  60.0231] P2        4466        0     148        3.3      115.6        0.0      0
+[  60.0231] C1           0     4476     306        4.0        0.0      269.7      0
+[  60.0231] C2           0     4461     317        3.5        0.0      327.9      0
+[  60.0231] Tampon   eklenen   alınan  ort.bekl.(ms)    ort.doluluk çekişme%
+[  60.0231] A          8937     8937        14.183      2.11/6       1.99
+[  60.0231] Üretilen (üreticiler)      : 8937
+[  60.0231] Tamamlanan (saf tüketici)  : 8937
+[  60.0231] Verim                      : 148.94 öğe/sn
+[  60.0231] Aktarma hızı               : 148.94 öğe/sn
+[  60.0231] Ort. öğe bekleme süresi    : 14.183 ms
+[  60.0231] Ort. bloke süresi/iplik    : 203.2 ms (sürenin %0.3'i)
+[  60.0231] Bloke olma sayısı          : 910
+[  60.0231] CPU kullanımı              : 0.46 sn (%0.8)
+[  60.0231] Kilitlenme sayısı          : 0 (0.00 /dk), kurtarma: 0
+[  60.0231] Tutarlılık denetimi        : BAŞARILI (eklenen 8937 - alınan 8937 = kalan 0; atılan 0)

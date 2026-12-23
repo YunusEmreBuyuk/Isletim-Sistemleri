@@ -1,0 +1,30 @@
+[   0.0003] Başlıyor: configs/deney4_darbogaz.txt (14 iş parçacığı, 1 tampon, 60 sn, kilit=güvenli, kurtarma=açık)
+[  60.0508] =============== PERFORMANS ÖZETİ: deney4_darbogaz.txt ===============
+[  60.0508] Süre: 60.00 sn
+[  60.0508] İplik  üretti tüketti  bloke#   kilit(ms)    dolu(ms)    boş(ms) kurban
+[  60.0508] P1        1110        0      49        4.1        0.0        0.0      0
+[  60.0508] P2        1111        0      33        3.4        0.0        0.0      0
+[  60.0508] P3        1111        0      37        3.4        0.0        0.0      0
+[  60.0508] P4        1110        0      38        3.4        0.0        0.0      0
+[  60.0508] C1           0      423    3993      178.7        0.0    54621.8      0
+[  60.0508] C2           0      445    3973      178.7        0.0    54358.9      0
+[  60.0508] C3           0      440    4051      188.8        0.0    54408.2      0
+[  60.0508] C4           0      466    4088      187.6        0.0    54131.0      0
+[  60.0508] C5           0      436    4041      182.6        0.0    54502.3      0
+[  60.0508] C6           0      425    4018      178.7        0.0    54615.7      0
+[  60.0508] C7           0      466    4028      183.5        0.0    54128.8      0
+[  60.0509] C8           0      451    4050      178.3        0.0    54321.0      0
+[  60.0509] C9           0      442    3979      178.9        0.0    54422.6      0
+[  60.0509] C10          0      448    3981      180.6        0.0    54351.8      0
+[  60.0509] Tampon   eklenen   alınan  ort.bekl.(ms)    ort.doluluk çekişme%
+[  60.0509] A          4442     4442         0.082      0.01/5      63.79
+[  60.0509] Üretilen (üreticiler)      : 4442
+[  60.0509] Tamamlanan (saf tüketici)  : 4442
+[  60.0509] Verim                      : 74.03 öğe/sn
+[  60.0509] Aktarma hızı               : 74.03 öğe/sn
+[  60.0509] Ort. öğe bekleme süresi    : 0.082 ms
+[  60.0509] Ort. bloke süresi/iplik    : 38978.1 ms (sürenin %65.0'i)
+[  60.0509] Bloke olma sayısı          : 40359
+[  60.0509] CPU kullanımı              : 2.10 sn (%3.5)
+[  60.0509] Kilitlenme sayısı          : 0 (0.00 /dk), kurtarma: 0
+[  60.0509] Tutarlılık denetimi        : BAŞARILI (eklenen 4442 - alınan 4442 = kalan 0; atılan 0)

@@ -1,0 +1,29 @@
+[   0.0004] Başlıyor: configs/deney5_dongusel.txt (12 iş parçacığı, 2 tampon, 60 sn, kilit=güvenli, kurtarma=açık)
+[  60.0225] =============== PERFORMANS ÖZETİ: deney5_dongusel.txt ===============
+[  60.0225] Süre: 60.01 sn
+[  60.0225] İplik  üretti tüketti  bloke#   kilit(ms)    dolu(ms)    boş(ms) kurban
+[  60.0225] P1         575        0      17        1.3        0.0        0.0      0
+[  60.0225] P2         575        0      12        0.8        0.0        0.0      0
+[  60.0225] C1         589      589    1929       32.6        0.0    52671.8      0
+[  60.0225] C2         575      575    1918       32.9        0.0    52855.4      0
+[  60.0225] C3         194      194    1170       36.7        0.0    57574.8      0
+[  60.0225] C4         195      195    1114       33.5        0.0    57544.9      0
+[  60.0225] C5         192      192    1188       36.7        0.0    57594.5      0
+[  60.0225] C6         187      187    1163       37.5        0.0    57648.1      0
+[  60.0225] C7         198      198    1144       34.6        0.0    57511.4      0
+[  60.0225] C8         198      198    1147       36.4        0.0    57504.2      0
+[  60.0225] C9           0      558    1901       33.3        0.0    53075.8      0
+[  60.0225] C10          0      592    1875       32.7        0.0    52660.0      0
+[  60.0225] Tampon   eklenen   alınan  ort.bekl.(ms)    ort.doluluk çekişme%
+[  60.0225] A          2314     2314         0.044      0.00/5      30.08
+[  60.0225] B          1164     1164         0.067      0.00/5      48.89
+[  60.0225] Üretilen (üreticiler)      : 1150
+[  60.0225] Tamamlanan (saf tüketici)  : 1150
+[  60.0225] Verim                      : 19.17 öğe/sn
+[  60.0225] Aktarma hızı               : 57.96 öğe/sn
+[  60.0225] Ort. öğe bekleme süresi    : 0.052 ms
+[  60.0226] Ort. bloke süresi/iplik    : 46415.8 ms (sürenin %77.4'i)
+[  60.0226] Bloke olma sayısı          : 14578
+[  60.0226] CPU kullanımı              : 0.88 sn (%1.5)
+[  60.0226] Kilitlenme sayısı          : 0 (0.00 /dk), kurtarma: 0
+[  60.0226] Tutarlılık denetimi        : BAŞARILI (eklenen 3478 - alınan 3478 = kalan 0; atılan 0)

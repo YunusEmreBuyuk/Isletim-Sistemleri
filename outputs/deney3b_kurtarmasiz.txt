@@ -1,0 +1,40 @@
+[   0.0001] Başlıyor: configs/deney3b_kurtarmasiz.txt (9 iş parçacığı, 2 tampon, 60 sn, kilit=iç içe, kurtarma=kapalı)
+[   0.0502] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   0.0502]   Döngüsel bekleme: C2 -[B kilidi]-> C3 -[A kilidi]-> C2
+[   0.0502]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   0.0502]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   0.0502]   Bloke: P3    bekliyor: B (kilidi)  tutuyor: -
+[   0.0502]   Bloke: P4    bekliyor: B (kilidi)  tutuyor: -
+[   0.0502]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   0.0502]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   0.0502]   Bloke: C3    bekliyor: A (kilidi)  tutuyor: B
+[   0.0502]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   0.0502]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: -
+[   0.0502]   Çekişme: A sahibi=C2 bekleyen=5 doluluk=1/5
+[   0.0502]   Çekişme: B sahibi=C3 bekleyen=4 doluluk=1/5
+[  60.0239] =============== PERFORMANS ÖZETİ: deney3b_kurtarmasiz.txt ===============
+[  60.0239] Süre: 60.00 sn
+[  60.0239] İplik  üretti tüketti  bloke#   kilit(ms)    dolu(ms)    boş(ms) kurban
+[  60.0239] P1           0        0       1    59990.6        0.0        0.0      0
+[  60.0239] P2           1        0       1    59978.1        0.0        0.0      0
+[  60.0240] P3           0        0       1    59990.6        0.0        0.0      0
+[  60.0240] P4           1        0       1    59978.0        0.0        0.0      0
+[  60.0240] C1           0        0       2    59990.6        0.0       10.9      0
+[  60.0240] C2           0        0       2    59989.3        0.0       10.9      0
+[  60.0240] C3           0        0       3    59989.4        0.0       10.9      0
+[  60.0240] C4           0        0       2    59990.6        0.0       10.9      0
+[  60.0240] C5           0        0       2    59990.6        0.0       10.9      0
+[  60.0240] Tampon   eklenen   alınan  ort.bekl.(ms)    ort.doluluk çekişme%
+[  60.0240] A             1        0         0.000      0.00/5      50.00
+[  60.0240] B             1        0         0.000      0.00/5      62.50
+[  60.0240] Üretilen (üreticiler)      : 2
+[  60.0240] Tamamlanan (saf tüketici)  : 0
+[  60.0240] Verim                      : 0.00 öğe/sn
+[  60.0240] Aktarma hızı               : 0.00 öğe/sn
+[  60.0240] Ort. öğe bekleme süresi    : 0.000 ms
+[  60.0240] Ort. bloke süresi/iplik    : 59993.6 ms (sürenin %100.0'i)
+[  60.0240] Bloke olma sayısı          : 15
+[  60.0240] CPU kullanımı              : 0.05 sn (%0.1)
+[  60.0240] Kilitlenme sayısı          : 1 (1.00 /dk), kurtarma: 0
+[  60.0240] İlk kilitlenme             : 0.050 sn
+[  60.0240] Tutarlılık denetimi        : BAŞARILI (eklenen 2 - alınan 0 = kalan 2; atılan 0)

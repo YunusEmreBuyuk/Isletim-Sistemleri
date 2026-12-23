@@ -1,0 +1,2235 @@
+[   0.0004] Başlıyor: configs/deney5b_icice.txt (12 iş parçacığı, 2 tampon, 60 sn, kilit=iç içe, kurtarma=açık)
+[   0.2686] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   0.2686]   Döngüsel bekleme: C1 -[B kilidi]-> C3 -[A kilidi]-> C1
+[   0.2686]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   0.2686]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   0.2686]   Bloke: C3    bekliyor: A (kilidi)  tutuyor: B
+[   0.2686]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   0.2686]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   0.2686]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   0.2686]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   0.2686]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   0.2686]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   0.2686]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   0.2686]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[   0.2686]   Çekişme: B sahibi=C3 bekleyen=6 doluluk=1/5
+[   0.2686]   Kurtarma: C1 vazgeçiriliyor; kilitlerini bırakacak.
+[   1.3893] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   1.3893]   Döngüsel bekleme: C1 -[B kilidi]-> C7 -[A kilidi]-> C1
+[   1.3893]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   1.3893]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   1.3893]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   1.3893]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   1.3893]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   1.3893]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   1.3893]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[   1.3893]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   1.3893]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   1.3893]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   1.3893]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[   1.3893]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[   1.3893]   Kurtarma: C7 vazgeçiriliyor; kilitlerini bırakacak.
+[   1.4394] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   1.4394]   Döngüsel bekleme: C1 -[B kilidi]-> C5 -[A kilidi]-> C1
+[   1.4394]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   1.4394]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   1.4394]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   1.4394]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   1.4394]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[   1.4394]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   1.4395]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   1.4395]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   1.4395]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   1.4395]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   1.4395]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[   1.4395]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=1/5
+[   1.4395]   Kurtarma: C5 vazgeçiriliyor; kilitlerini bırakacak.
+[   1.4896] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   1.4896]   Döngüsel bekleme: C1 -[B kilidi]-> C4 -[A kilidi]-> C1
+[   1.4896]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   1.4896]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   1.4896]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   1.4896]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   1.4896]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   1.4896]   Bloke: C4    bekliyor: A (kilidi)  tutuyor: B
+[   1.4896]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   1.4896]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   1.4896]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   1.4896]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   1.4896]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   1.4896]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   1.4896]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[   1.4896]   Çekişme: B sahibi=C4 bekleyen=6 doluluk=1/5
+[   1.4896]   Kurtarma: C4 vazgeçiriliyor; kilitlerini bırakacak.
+[   1.5397] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   1.5397]   Döngüsel bekleme: C1 -[B kilidi]-> C8 -[A kilidi]-> C1
+[   1.5397]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   1.5397]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   1.5398]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   1.5398]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   1.5398]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   1.5398]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   1.5398]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   1.5398]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   1.5398]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   1.5398]   Bloke: C8    bekliyor: A (kilidi)  tutuyor: B
+[   1.5398]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   1.5398]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   1.5398]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[   1.5398]   Çekişme: B sahibi=C8 bekleyen=6 doluluk=1/5
+[   1.5398]   Kurtarma: C8 vazgeçiriliyor; kilitlerini bırakacak.
+[   1.5879] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   1.5879]   Döngüsel bekleme: C1 -[B kilidi]-> C6 -[A kilidi]-> C1
+[   1.5879]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   1.5879]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   1.5879]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   1.5879]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   1.5879]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   1.5879]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   1.5879]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   1.5879]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   1.5879]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   1.5879]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   1.5879]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   1.5879]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   1.5879]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[   1.5879]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[   1.5881]   Kurtarma: C6 vazgeçiriliyor; kilitlerini bırakacak.
+[   1.6372] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   1.6372]   Döngüsel bekleme: C1 -[B kilidi]-> C5 -[A kilidi]-> C1
+[   1.6372]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   1.6372]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   1.6372]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   1.6372]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   1.6372]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   1.6372]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   1.6372]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[   1.6372]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   1.6372]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   1.6372]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   1.6372]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   1.6372]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   1.6372]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[   1.6372]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=1/5
+[   1.6372]   Kurtarma: C1 vazgeçiriliyor; kilitlerini bırakacak.
+[   2.2006] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   2.2006]   Döngüsel bekleme: C1 -[B kilidi]-> C6 -[A kilidi]-> C1
+[   2.2006]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   2.2006]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   2.2006]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   2.2006]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   2.2006]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   2.2006]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   2.2006]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   2.2006]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   2.2007]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   2.2007]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   2.2007]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[   2.2007]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[   2.2007]   Kurtarma: C6 vazgeçiriliyor; kilitlerini bırakacak.
+[   2.2507] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   2.2507]   Döngüsel bekleme: C1 -[B kilidi]-> C8 -[A kilidi]-> C1
+[   2.2507]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   2.2507]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   2.2507]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   2.2509]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   2.2509]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   2.2509]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   2.2509]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   2.2509]   Bloke: C8    bekliyor: A (kilidi)  tutuyor: B
+[   2.2509]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   2.2509]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   2.2509]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[   2.2509]   Çekişme: B sahibi=C8 bekleyen=6 doluluk=1/5
+[   2.2509]   Kurtarma: C8 vazgeçiriliyor; kilitlerini bırakacak.
+[   2.4209] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   2.4209]   Döngüsel bekleme: C2 -[B kilidi]-> C4 -[A kilidi]-> C2
+[   2.4209]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   2.4209]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   2.4209]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   2.4209]   Bloke: C4    bekliyor: A (kilidi)  tutuyor: B
+[   2.4209]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   2.4209]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   2.4209]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   2.4210]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   2.4210]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   2.4210]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   2.4210]   Çekişme: A sahibi=C2 bekleyen=4 doluluk=1/5
+[   2.4210]   Çekişme: B sahibi=C4 bekleyen=6 doluluk=1/5
+[   2.4210]   Kurtarma: C2 vazgeçiriliyor; kilitlerini bırakacak.
+[   4.0809] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   4.0810]   Döngüsel bekleme: C2 -[B kilidi]-> C8 -[A kilidi]-> C2
+[   4.0810]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   4.0810]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   4.0810]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   4.0810]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   4.0810]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   4.0810]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   4.0810]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   4.0810]   Bloke: C8    bekliyor: A (kilidi)  tutuyor: B
+[   4.0810]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   4.0810]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   4.0810]   Çekişme: A sahibi=C2 bekleyen=4 doluluk=1/5
+[   4.0810]   Çekişme: B sahibi=C8 bekleyen=6 doluluk=1/5
+[   4.0810]   Kurtarma: C2 vazgeçiriliyor; kilitlerini bırakacak.
+[   4.3914] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   4.3914]   Döngüsel bekleme: C1 -[B kilidi]-> C6 -[A kilidi]-> C1
+[   4.3914]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   4.3914]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   4.3914]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   4.3914]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   4.3914]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   4.3914]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   4.3914]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   4.3914]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   4.3914]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   4.3914]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   4.3914]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[   4.3914]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[   4.3914]   Kurtarma: C1 vazgeçiriliyor; kilitlerini bırakacak.
+[   4.5893] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   4.5893]   Döngüsel bekleme: C2 -[B kilidi]-> C8 -[A kilidi]-> C2
+[   4.5893]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   4.5893]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   4.5893]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   4.5893]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   4.5893]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   4.5893]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   4.5893]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   4.5893]   Bloke: C8    bekliyor: A (kilidi)  tutuyor: B
+[   4.5893]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   4.5893]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   4.5893]   Çekişme: A sahibi=C2 bekleyen=4 doluluk=1/5
+[   4.5894]   Çekişme: B sahibi=C8 bekleyen=6 doluluk=1/5
+[   4.5894]   Kurtarma: C2 vazgeçiriliyor; kilitlerini bırakacak.
+[   5.3143] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   5.3143]   Döngüsel bekleme: C1 -[B kilidi]-> C8 -[A kilidi]-> C1
+[   5.3143]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   5.3143]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   5.3143]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   5.3143]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   5.3143]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   5.3143]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   5.3143]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   5.3143]   Bloke: C8    bekliyor: A (kilidi)  tutuyor: B
+[   5.3143]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   5.3143]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   5.3143]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[   5.3143]   Çekişme: B sahibi=C8 bekleyen=6 doluluk=1/5
+[   5.3143]   Kurtarma: C8 vazgeçiriliyor; kilitlerini bırakacak.
+[   5.3641] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   5.3641]   Döngüsel bekleme: C1 -[B kilidi]-> C7 -[A kilidi]-> C1
+[   5.3641]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   5.3641]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   5.3641]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   5.3641]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   5.3641]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   5.3641]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   5.3641]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[   5.3641]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   5.3641]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   5.3641]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   5.3641]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[   5.3641]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[   5.3641]   Kurtarma: C7 vazgeçiriliyor; kilitlerini bırakacak.
+[   5.4142] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   5.4142]   Döngüsel bekleme: C1 -[B kilidi]-> C6 -[A kilidi]-> C1
+[   5.4142]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   5.4143]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   5.4143]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   5.4143]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   5.4144]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   5.4144]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   5.4144]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   5.4144]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   5.4144]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   5.4144]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   5.4144]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   5.4144]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   5.4144]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[   5.4144]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[   5.4144]   Kurtarma: C6 vazgeçiriliyor; kilitlerini bırakacak.
+[   5.4629] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   5.4629]   Döngüsel bekleme: C1 -[B kilidi]-> C4 -[A kilidi]-> C1
+[   5.4629]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   5.4629]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   5.4629]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   5.4630]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   5.4630]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   5.4630]   Bloke: C4    bekliyor: A (kilidi)  tutuyor: B
+[   5.4630]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   5.4630]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   5.4630]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   5.4630]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   5.4630]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   5.4630]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   5.4630]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[   5.4630]   Çekişme: B sahibi=C4 bekleyen=6 doluluk=1/5
+[   5.4630]   Kurtarma: C4 vazgeçiriliyor; kilitlerini bırakacak.
+[   5.5106] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   5.5107]   Döngüsel bekleme: C1 -[B kilidi]-> C5 -[A kilidi]-> C1
+[   5.5107]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   5.5107]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   5.5107]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   5.5107]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   5.5107]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   5.5107]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   5.5107]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[   5.5107]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   5.5107]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   5.5107]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   5.5107]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   5.5107]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   5.5107]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[   5.5107]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=1/5
+[   5.5107]   Kurtarma: C5 vazgeçiriliyor; kilitlerini bırakacak.
+[   5.5581] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   5.5581]   Döngüsel bekleme: C1 -[B kilidi]-> C6 -[A kilidi]-> C1
+[   5.5582]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   5.5582]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   5.5582]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   5.5582]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   5.5582]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   5.5582]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   5.5582]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   5.5582]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   5.5582]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   5.5582]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   5.5582]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   5.5582]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   5.5583]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[   5.5583]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[   5.5583]   Kurtarma: C1 vazgeçiriliyor; kilitlerini bırakacak.
+[   5.7202] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   5.7202]   Döngüsel bekleme: C1 -[B kilidi]-> C6 -[A kilidi]-> C1
+[   5.7202]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   5.7202]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   5.7202]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   5.7202]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   5.7202]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   5.7202]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   5.7202]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   5.7202]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   5.7202]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   5.7202]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   5.7202]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[   5.7202]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[   5.7202]   Kurtarma: C6 vazgeçiriliyor; kilitlerini bırakacak.
+[   5.7903] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   5.7904]   Döngüsel bekleme: C1 -[B kilidi]-> C8 -[A kilidi]-> C1
+[   5.7904]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   5.7904]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   5.7904]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   5.7904]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   5.7904]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   5.7904]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   5.7904]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   5.7904]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   5.7904]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   5.7904]   Bloke: C8    bekliyor: A (kilidi)  tutuyor: B
+[   5.7904]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   5.7904]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   5.7904]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[   5.7904]   Çekişme: B sahibi=C8 bekleyen=6 doluluk=1/5
+[   5.7904]   Kurtarma: C8 vazgeçiriliyor; kilitlerini bırakacak.
+[   5.8403] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   5.8403]   Döngüsel bekleme: C2 -[B kilidi]-> C4 -[A kilidi]-> C2
+[   5.8405]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   5.8405]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   5.8405]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   5.8405]   Bloke: C4    bekliyor: A (kilidi)  tutuyor: B
+[   5.8405]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   5.8405]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   5.8405]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   5.8405]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   5.8405]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   5.8405]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   5.8405]   Çekişme: A sahibi=C2 bekleyen=4 doluluk=1/5
+[   5.8406]   Çekişme: B sahibi=C4 bekleyen=6 doluluk=1/5
+[   5.8406]   Kurtarma: C4 vazgeçiriliyor; kilitlerini bırakacak.
+[   5.8903] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   5.8903]   Döngüsel bekleme: C2 -[B kilidi]-> C3 -[A kilidi]-> C2
+[   5.8904]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   5.8904]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   5.8904]   Bloke: C3    bekliyor: A (kilidi)  tutuyor: B
+[   5.8904]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   5.8904]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   5.8904]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   5.8904]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   5.8904]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   5.8904]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   5.8904]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   5.8904]   Çekişme: A sahibi=C2 bekleyen=4 doluluk=1/5
+[   5.8904]   Çekişme: B sahibi=C3 bekleyen=6 doluluk=1/5
+[   5.8904]   Kurtarma: C3 vazgeçiriliyor; kilitlerini bırakacak.
+[   5.9386] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   5.9386]   Döngüsel bekleme: C2 -[B kilidi]-> C6 -[A kilidi]-> C2
+[   5.9386]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   5.9387]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   5.9387]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   5.9387]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   5.9387]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   5.9387]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   5.9387]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   5.9387]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   5.9387]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   5.9387]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   5.9387]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   5.9387]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   5.9387]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[   5.9387]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[   5.9387]   Kurtarma: C2 vazgeçiriliyor; kilitlerini bırakacak.
+[   6.0830] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   6.0830]   Döngüsel bekleme: C1 -[B kilidi]-> C3 -[A kilidi]-> C1
+[   6.0830]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   6.0830]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   6.0830]   Bloke: C3    bekliyor: A (kilidi)  tutuyor: B
+[   6.0830]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   6.0830]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   6.0830]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   6.0830]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   6.0830]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   6.0830]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   6.0830]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   6.0830]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[   6.0830]   Çekişme: B sahibi=C3 bekleyen=6 doluluk=1/5
+[   6.0830]   Kurtarma: C3 vazgeçiriliyor; kilitlerini bırakacak.
+[   6.1281] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   6.1281]   Döngüsel bekleme: C1 -[B kilidi]-> C6 -[A kilidi]-> C1
+[   6.1281]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   6.1282]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   6.1282]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   6.1282]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   6.1282]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   6.1282]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   6.1283]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   6.1283]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   6.1283]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   6.1283]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   6.1283]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[   6.1283]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[   6.1283]   Kurtarma: C1 vazgeçiriliyor; kilitlerini bırakacak.
+[   6.6986] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   6.6987]   Döngüsel bekleme: C2 -[B kilidi]-> C4 -[A kilidi]-> C2
+[   6.6987]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   6.6987]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   6.6987]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   6.6987]   Bloke: C4    bekliyor: A (kilidi)  tutuyor: B
+[   6.6987]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   6.6987]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   6.6987]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   6.6987]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   6.6987]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   6.6987]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   6.6987]   Çekişme: A sahibi=C2 bekleyen=4 doluluk=1/5
+[   6.6988]   Çekişme: B sahibi=C4 bekleyen=6 doluluk=1/5
+[   6.6988]   Kurtarma: C4 vazgeçiriliyor; kilitlerini bırakacak.
+[   6.7435] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   6.7435]   Döngüsel bekleme: C2 -[B kilidi]-> C5 -[A kilidi]-> C2
+[   6.7435]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   6.7435]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   6.7435]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   6.7435]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   6.7435]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[   6.7435]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   6.7435]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   6.7435]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   6.7435]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   6.7435]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   6.7435]   Çekişme: A sahibi=C2 bekleyen=4 doluluk=1/5
+[   6.7435]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=1/5
+[   6.7435]   Kurtarma: C5 vazgeçiriliyor; kilitlerini bırakacak.
+[   6.7928] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   6.7928]   Döngüsel bekleme: C2 -[B kilidi]-> C7 -[A kilidi]-> C2
+[   6.7928]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   6.7928]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   6.7928]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   6.7928]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   6.7928]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   6.7928]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   6.7928]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   6.7928]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   6.7928]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[   6.7928]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   6.7928]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   6.7928]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   6.7928]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[   6.7928]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[   6.7928]   Kurtarma: C7 vazgeçiriliyor; kilitlerini bırakacak.
+[   6.8425] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   6.8425]   Döngüsel bekleme: C1 -[B kilidi]-> C6 -[A kilidi]-> C1
+[   6.8425]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   6.8425]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   6.8425]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   6.8425]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   6.8425]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   6.8425]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   6.8425]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   6.8425]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   6.8425]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   6.8425]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   6.8426]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   6.8427]   Çekişme: A sahibi=C1 bekleyen=5 doluluk=1/5
+[   6.8427]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=2/5
+[   6.8427]   Kurtarma: C6 vazgeçiriliyor; kilitlerini bırakacak.
+[   6.8914] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   6.8914]   Döngüsel bekleme: C1 -[B kilidi]-> C5 -[A kilidi]-> C1
+[   6.8914]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   6.8914]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   6.8914]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   6.8914]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   6.8914]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   6.8914]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[   6.8914]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   6.8914]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   6.8914]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   6.8914]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   6.8914]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   6.8914]   Çekişme: A sahibi=C1 bekleyen=5 doluluk=1/5
+[   6.8914]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=2/5
+[   6.8914]   Kurtarma: C5 vazgeçiriliyor; kilitlerini bırakacak.
+[   6.9415] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   6.9415]   Döngüsel bekleme: C1 -[B kilidi]-> C7 -[A kilidi]-> C1
+[   6.9415]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   6.9415]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   6.9415]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   6.9415]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   6.9415]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   6.9415]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   6.9415]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   6.9415]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   6.9415]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[   6.9415]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   6.9415]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   6.9415]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   6.9415]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[   6.9415]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=2/5
+[   6.9415]   Kurtarma: C7 vazgeçiriliyor; kilitlerini bırakacak.
+[   6.9849] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   6.9849]   Döngüsel bekleme: C1 -[B kilidi]-> C6 -[A kilidi]-> C1
+[   6.9849]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   6.9849]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   6.9849]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   6.9849]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   6.9849]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   6.9849]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   6.9849]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   6.9849]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   6.9849]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   6.9849]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   6.9849]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   6.9849]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   6.9849]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[   6.9849]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=2/5
+[   6.9849]   Kurtarma: C1 vazgeçiriliyor; kilitlerini bırakacak.
+[   7.0350] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   7.0351]   Döngüsel bekleme: C2 -[B kilidi]-> C6 -[A kilidi]-> C2
+[   7.0351]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   7.0351]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   7.0351]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   7.0351]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   7.0351]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   7.0351]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   7.0351]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   7.0351]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   7.0351]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   7.0351]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   7.0351]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   7.0351]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   7.0351]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[   7.0351]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=2/5
+[   7.0351]   Kurtarma: C2 vazgeçiriliyor; kilitlerini bırakacak.
+[   7.0852] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   7.0852]   Döngüsel bekleme: C1 -[B kilidi]-> C4 -[A kilidi]-> C1
+[   7.0852]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   7.0852]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   7.0852]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   7.0852]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   7.0852]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   7.0852]   Bloke: C4    bekliyor: A (kilidi)  tutuyor: B
+[   7.0852]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   7.0852]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   7.0852]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   7.0853]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   7.0853]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   7.0853]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   7.0853]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[   7.0853]   Çekişme: B sahibi=C4 bekleyen=6 doluluk=1/5
+[   7.0853]   Kurtarma: C4 vazgeçiriliyor; kilitlerini bırakacak.
+[   7.1353] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   7.1353]   Döngüsel bekleme: C1 -[B kilidi]-> C7 -[A kilidi]-> C1
+[   7.1353]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   7.1353]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   7.1353]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   7.1353]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   7.1353]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   7.1353]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   7.1353]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   7.1353]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   7.1354]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[   7.1354]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   7.1354]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   7.1354]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   7.1354]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[   7.1354]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[   7.1354]   Kurtarma: C7 vazgeçiriliyor; kilitlerini bırakacak.
+[   7.1854] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   7.1854]   Döngüsel bekleme: C1 -[B kilidi]-> C6 -[A kilidi]-> C1
+[   7.1854]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   7.1854]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   7.1854]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   7.1855]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   7.1855]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   7.1855]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   7.1855]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   7.1855]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   7.1855]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   7.1855]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   7.1855]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   7.1855]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   7.1855]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[   7.1855]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[   7.1855]   Kurtarma: C6 vazgeçiriliyor; kilitlerini bırakacak.
+[   7.2330] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   7.2330]   Döngüsel bekleme: C1 -[B kilidi]-> C3 -[A kilidi]-> C1
+[   7.2330]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   7.2330]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   7.2330]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   7.2330]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   7.2330]   Bloke: C3    bekliyor: A (kilidi)  tutuyor: B
+[   7.2330]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   7.2330]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   7.2330]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   7.2330]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   7.2330]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   7.2330]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   7.2330]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   7.2332]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[   7.2332]   Çekişme: B sahibi=C3 bekleyen=6 doluluk=1/5
+[   7.2332]   Kurtarma: C3 vazgeçiriliyor; kilitlerini bırakacak.
+[   7.2798] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   7.2798]   Döngüsel bekleme: C1 -[B kilidi]-> C7 -[A kilidi]-> C1
+[   7.2798]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   7.2798]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   7.2798]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   7.2798]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   7.2798]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   7.2798]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   7.2798]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   7.2798]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   7.2798]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[   7.2798]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   7.2798]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   7.2798]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   7.2798]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[   7.2798]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[   7.2798]   Kurtarma: C7 vazgeçiriliyor; kilitlerini bırakacak.
+[   7.3299] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   7.3299]   Döngüsel bekleme: C2 -[B kilidi]-> C3 -[A kilidi]-> C2
+[   7.3299]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   7.3299]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   7.3299]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   7.3299]   Bloke: C3    bekliyor: A (kilidi)  tutuyor: B
+[   7.3299]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   7.3299]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   7.3299]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   7.3299]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   7.3299]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   7.3299]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   7.3299]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   7.3299]   Çekişme: A sahibi=C2 bekleyen=5 doluluk=1/5
+[   7.3299]   Çekişme: B sahibi=C3 bekleyen=6 doluluk=2/5
+[   7.3299]   Kurtarma: C3 vazgeçiriliyor; kilitlerini bırakacak.
+[   7.3794] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   7.3795]   Döngüsel bekleme: C2 -[B kilidi]-> C6 -[A kilidi]-> C2
+[   7.3795]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   7.3795]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   7.3795]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   7.3795]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   7.3795]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   7.3795]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   7.3795]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   7.3795]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   7.3795]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   7.3795]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   7.3795]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   7.3795]   Çekişme: A sahibi=C2 bekleyen=5 doluluk=1/5
+[   7.3795]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=2/5
+[   7.3795]   Kurtarma: C2 vazgeçiriliyor; kilitlerini bırakacak.
+[   7.4282] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   7.4282]   Döngüsel bekleme: C1 -[B kilidi]-> C6 -[A kilidi]-> C1
+[   7.4282]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   7.4282]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   7.4282]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   7.4282]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   7.4282]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   7.4282]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   7.4282]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   7.4282]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   7.4282]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   7.4282]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   7.4282]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   7.4282]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   7.4282]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[   7.4283]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=2/5
+[   7.4284]   Kurtarma: C1 vazgeçiriliyor; kilitlerini bırakacak.
+[   7.4761] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   7.4761]   Döngüsel bekleme: C2 -[B kilidi]-> C7 -[A kilidi]-> C2
+[   7.4761]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   7.4761]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   7.4761]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   7.4761]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   7.4761]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   7.4761]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   7.4761]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   7.4761]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[   7.4761]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   7.4761]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   7.4761]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   7.4761]   Çekişme: A sahibi=C2 bekleyen=5 doluluk=2/5
+[   7.4761]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[   7.4761]   Kurtarma: C2 vazgeçiriliyor; kilitlerini bırakacak.
+[   7.5231] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   7.5233]   Döngüsel bekleme: C1 -[B kilidi]-> C7 -[A kilidi]-> C1
+[   7.5233]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   7.5233]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   7.5233]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   7.5233]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   7.5233]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   7.5233]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   7.5233]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[   7.5233]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   7.5233]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   7.5233]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   7.5233]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=3/5
+[   7.5233]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[   7.5233]   Kurtarma: C7 vazgeçiriliyor; kilitlerini bırakacak.
+[   7.5695] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   7.5695]   Döngüsel bekleme: C1 -[B kilidi]-> C8 -[A kilidi]-> C1
+[   7.5695]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   7.5695]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   7.5695]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   7.5695]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   7.5695]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   7.5695]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   7.5696]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   7.5696]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   7.5696]   Bloke: C8    bekliyor: A (kilidi)  tutuyor: B
+[   7.5696]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   7.5696]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   7.5696]   Çekişme: A sahibi=C1 bekleyen=5 doluluk=3/5
+[   7.5696]   Çekişme: B sahibi=C8 bekleyen=6 doluluk=1/5
+[   7.5696]   Kurtarma: C8 vazgeçiriliyor; kilitlerini bırakacak.
+[   7.6153] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   7.6153]   Döngüsel bekleme: C1 -[B kilidi]-> C3 -[A kilidi]-> C1
+[   7.6153]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   7.6153]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   7.6153]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   7.6154]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   7.6154]   Bloke: C3    bekliyor: A (kilidi)  tutuyor: B
+[   7.6154]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   7.6154]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   7.6154]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   7.6154]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   7.6154]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   7.6154]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   7.6154]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   7.6155]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=3/5
+[   7.6155]   Çekişme: B sahibi=C3 bekleyen=6 doluluk=1/5
+[   7.6155]   Kurtarma: C3 vazgeçiriliyor; kilitlerini bırakacak.
+[   7.6642] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   7.6643]   Döngüsel bekleme: C1 -[B kilidi]-> C5 -[A kilidi]-> C1
+[   7.6644]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   7.6644]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   7.6644]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   7.6644]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   7.6644]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   7.6644]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   7.6644]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[   7.6644]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   7.6644]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   7.6644]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   7.6644]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   7.6644]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   7.6644]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=3/5
+[   7.6644]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=1/5
+[   7.6644]   Kurtarma: C5 vazgeçiriliyor; kilitlerini bırakacak.
+[   7.7145] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   7.7145]   Döngüsel bekleme: C1 -[B kilidi]-> C6 -[A kilidi]-> C1
+[   7.7145]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   7.7145]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   7.7145]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   7.7145]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   7.7145]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   7.7145]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   7.7145]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   7.7146]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   7.7146]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   7.7146]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   7.7146]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   7.7146]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   7.7146]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=3/5
+[   7.7146]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[   7.7146]   Kurtarma: C6 vazgeçiriliyor; kilitlerini bırakacak.
+[   7.7618] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   7.7619]   Döngüsel bekleme: C1 -[B kilidi]-> C4 -[A kilidi]-> C1
+[   7.7619]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   7.7619]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   7.7619]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   7.7619]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   7.7619]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   7.7619]   Bloke: C4    bekliyor: A (kilidi)  tutuyor: B
+[   7.7619]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   7.7619]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   7.7619]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   7.7619]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   7.7619]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   7.7620]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   7.7620]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=3/5
+[   7.7620]   Çekişme: B sahibi=C4 bekleyen=6 doluluk=1/5
+[   7.7620]   Kurtarma: C4 vazgeçiriliyor; kilitlerini bırakacak.
+[   7.8080] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   7.8080]   Döngüsel bekleme: C1 -[B kilidi]-> C7 -[A kilidi]-> C1
+[   7.8080]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   7.8080]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   7.8080]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   7.8080]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   7.8080]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   7.8080]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   7.8080]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   7.8080]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   7.8080]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[   7.8080]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   7.8080]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   7.8080]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   7.8080]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=3/5
+[   7.8080]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[   7.8080]   Kurtarma: C1 vazgeçiriliyor; kilitlerini bırakacak.
+[   7.8581] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   7.8583]   Döngüsel bekleme: C1 -[B kilidi]-> C6 -[A kilidi]-> C1
+[   7.8583]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   7.8583]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   7.8583]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   7.8583]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   7.8583]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   7.8583]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   7.8583]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   7.8583]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   7.8583]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   7.8583]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   7.8583]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=3/5
+[   7.8583]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[   7.8583]   Kurtarma: C6 vazgeçiriliyor; kilitlerini bırakacak.
+[   7.9084] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   7.9084]   Döngüsel bekleme: C1 -[B kilidi]-> C3 -[A kilidi]-> C1
+[   7.9084]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   7.9084]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   7.9084]   Bloke: C3    bekliyor: A (kilidi)  tutuyor: B
+[   7.9084]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   7.9084]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   7.9084]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   7.9084]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   7.9084]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   7.9084]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   7.9084]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   7.9084]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=3/5
+[   7.9084]   Çekişme: B sahibi=C3 bekleyen=6 doluluk=1/5
+[   7.9084]   Kurtarma: C3 vazgeçiriliyor; kilitlerini bırakacak.
+[   7.9537] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   7.9537]   Döngüsel bekleme: C1 -[B kilidi]-> C5 -[A kilidi]-> C1
+[   7.9537]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   7.9537]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   7.9537]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   7.9537]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   7.9537]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   7.9537]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   7.9537]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[   7.9537]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   7.9537]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   7.9538]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   7.9538]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   7.9538]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   7.9538]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=3/5
+[   7.9538]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=1/5
+[   7.9538]   Kurtarma: C5 vazgeçiriliyor; kilitlerini bırakacak.
+[   8.0038] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   8.0038]   Döngüsel bekleme: C2 -[B kilidi]-> C3 -[A kilidi]-> C2
+[   8.0038]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   8.0038]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   8.0038]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   8.0038]   Bloke: C3    bekliyor: A (kilidi)  tutuyor: B
+[   8.0038]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   8.0038]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   8.0038]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   8.0038]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   8.0038]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   8.0038]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   8.0038]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   8.0040]   Çekişme: A sahibi=C2 bekleyen=5 doluluk=3/5
+[   8.0040]   Çekişme: B sahibi=C3 bekleyen=6 doluluk=2/5
+[   8.0040]   Kurtarma: C3 vazgeçiriliyor; kilitlerini bırakacak.
+[   8.0497] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   8.0497]   Döngüsel bekleme: C2 -[B kilidi]-> C6 -[A kilidi]-> C2
+[   8.0497]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   8.0497]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   8.0497]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   8.0499]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   8.0499]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   8.0499]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   8.0499]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   8.0499]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   8.0499]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   8.0499]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   8.0499]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   8.0499]   Çekişme: A sahibi=C2 bekleyen=5 doluluk=3/5
+[   8.0499]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=2/5
+[   8.0499]   Kurtarma: C2 vazgeçiriliyor; kilitlerini bırakacak.
+[   8.1000] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   8.1000]   Döngüsel bekleme: C1 -[B kilidi]-> C7 -[A kilidi]-> C1
+[   8.1000]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   8.1000]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   8.1000]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   8.1000]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   8.1000]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   8.1000]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   8.1000]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   8.1000]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   8.1000]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[   8.1000]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   8.1000]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   8.1000]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   8.1000]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=3/5
+[   8.1000]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[   8.1000]   Kurtarma: C7 vazgeçiriliyor; kilitlerini bırakacak.
+[   8.1501] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   8.1501]   Döngüsel bekleme: C1 -[B kilidi]-> C4 -[A kilidi]-> C1
+[   8.1501]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   8.1501]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   8.1501]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   8.1501]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   8.1501]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   8.1501]   Bloke: C4    bekliyor: A (kilidi)  tutuyor: B
+[   8.1501]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   8.1501]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   8.1501]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   8.1501]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   8.1501]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   8.1501]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   8.1501]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=3/5
+[   8.1502]   Çekişme: B sahibi=C4 bekleyen=6 doluluk=1/5
+[   8.1502]   Kurtarma: C4 vazgeçiriliyor; kilitlerini bırakacak.
+[   8.2003] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   8.2003]   Döngüsel bekleme: C2 -[B kilidi]-> C5 -[A kilidi]-> C2
+[   8.2003]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   8.2003]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   8.2003]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   8.2003]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   8.2003]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   8.2003]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   8.2003]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[   8.2003]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   8.2003]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   8.2003]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   8.2003]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   8.2003]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   8.2003]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=2/5
+[   8.2003]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=2/5
+[   8.2003]   Kurtarma: C5 vazgeçiriliyor; kilitlerini bırakacak.
+[   8.2503] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   8.2504]   Döngüsel bekleme: C2 -[B kilidi]-> C6 -[A kilidi]-> C2
+[   8.2504]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   8.2504]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   8.2504]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   8.2504]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   8.2504]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   8.2504]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   8.2504]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   8.2504]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   8.2504]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   8.2504]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   8.2504]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   8.2504]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   8.2504]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=2/5
+[   8.2504]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=2/5
+[   8.2504]   Kurtarma: C2 vazgeçiriliyor; kilitlerini bırakacak.
+[   8.2986] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   8.2987]   Döngüsel bekleme: C1 -[B kilidi]-> C6 -[A kilidi]-> C1
+[   8.2987]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   8.2987]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   8.2987]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   8.2987]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   8.2987]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   8.2987]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   8.2987]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   8.2987]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   8.2987]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   8.2987]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   8.2987]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   8.2987]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   8.2987]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[   8.2987]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=2/5
+[   8.2987]   Kurtarma: C1 vazgeçiriliyor; kilitlerini bırakacak.
+[   8.3488] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   8.3488]   Döngüsel bekleme: C2 -[B kilidi]-> C5 -[A kilidi]-> C2
+[   8.3488]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   8.3488]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   8.3488]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   8.3488]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   8.3488]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   8.3488]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   8.3488]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[   8.3488]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   8.3488]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   8.3488]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   8.3488]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   8.3488]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   8.3488]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[   8.3488]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=1/5
+[   8.3488]   Kurtarma: C5 vazgeçiriliyor; kilitlerini bırakacak.
+[   8.3974] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   8.3974]   Döngüsel bekleme: C2 -[B kilidi]-> C3 -[A kilidi]-> C2
+[   8.3974]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   8.3974]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   8.3974]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   8.3974]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   8.3974]   Bloke: C3    bekliyor: A (kilidi)  tutuyor: B
+[   8.3974]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   8.3975]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   8.3975]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   8.3975]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   8.3975]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   8.3975]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   8.3975]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   8.3975]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[   8.3975]   Çekişme: B sahibi=C3 bekleyen=6 doluluk=1/5
+[   8.3975]   Kurtarma: C3 vazgeçiriliyor; kilitlerini bırakacak.
+[   8.4442] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   8.4442]   Döngüsel bekleme: C2 -[B kilidi]-> C6 -[A kilidi]-> C2
+[   8.4442]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   8.4442]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   8.4442]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   8.4444]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   8.4444]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   8.4444]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   8.4444]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   8.4444]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   8.4444]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   8.4444]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   8.4444]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   8.4444]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   8.4444]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[   8.4444]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[   8.4444]   Kurtarma: C6 vazgeçiriliyor; kilitlerini bırakacak.
+[   8.4945] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   8.4945]   Döngüsel bekleme: C2 -[B kilidi]-> C5 -[A kilidi]-> C2
+[   8.4945]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   8.4945]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   8.4945]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   8.4945]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   8.4945]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   8.4945]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   8.4945]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[   8.4945]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   8.4945]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   8.4945]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   8.4945]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   8.4945]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   8.4945]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[   8.4945]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=1/5
+[   8.4945]   Kurtarma: C5 vazgeçiriliyor; kilitlerini bırakacak.
+[   8.5399] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   8.5399]   Döngüsel bekleme: C1 -[B kilidi]-> C7 -[A kilidi]-> C1
+[   8.5399]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   8.5399]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   8.5399]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   8.5399]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   8.5399]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   8.5399]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   8.5399]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   8.5399]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[   8.5399]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   8.5399]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   8.5399]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   8.5399]   Çekişme: A sahibi=C1 bekleyen=5 doluluk=1/5
+[   8.5399]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=2/5
+[   8.5399]   Kurtarma: C7 vazgeçiriliyor; kilitlerini bırakacak.
+[   8.5856] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   8.5856]   Döngüsel bekleme: C1 -[B kilidi]-> C3 -[A kilidi]-> C1
+[   8.5856]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   8.5856]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   8.5856]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   8.5856]   Bloke: C3    bekliyor: A (kilidi)  tutuyor: B
+[   8.5856]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   8.5856]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   8.5856]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   8.5856]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   8.5856]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   8.5856]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   8.5856]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   8.5856]   Çekişme: A sahibi=C1 bekleyen=5 doluluk=1/5
+[   8.5857]   Çekişme: B sahibi=C3 bekleyen=6 doluluk=2/5
+[   8.5857]   Kurtarma: C3 vazgeçiriliyor; kilitlerini bırakacak.
+[   8.6358] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   8.6358]   Döngüsel bekleme: C2 -[B kilidi]-> C5 -[A kilidi]-> C2
+[   8.6358]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   8.6358]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   8.6358]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   8.6358]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   8.6359]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   8.6359]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[   8.6359]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   8.6359]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   8.6359]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   8.6359]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   8.6359]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   8.6359]   Çekişme: A sahibi=C2 bekleyen=5 doluluk=1/5
+[   8.6359]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=2/5
+[   8.6359]   Kurtarma: C2 vazgeçiriliyor; kilitlerini bırakacak.
+[   8.6845] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   8.6845]   Döngüsel bekleme: C1 -[B kilidi]-> C8 -[A kilidi]-> C1
+[   8.6845]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   8.6845]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   8.6845]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   8.6845]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   8.6845]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   8.6845]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   8.6845]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   8.6846]   Bloke: C8    bekliyor: A (kilidi)  tutuyor: B
+[   8.6846]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   8.6846]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   8.6846]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[   8.6846]   Çekişme: B sahibi=C8 bekleyen=6 doluluk=1/5
+[   8.6846]   Kurtarma: C8 vazgeçiriliyor; kilitlerini bırakacak.
+[   8.7347] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   8.7347]   Döngüsel bekleme: C1 -[B kilidi]-> C6 -[A kilidi]-> C1
+[   8.7347]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   8.7347]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[   8.7347]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[   8.7347]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   8.7347]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   8.7347]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   8.7347]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   8.7347]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   8.7347]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   8.7347]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   8.7347]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   8.7347]   Çekişme: A sahibi=C1 bekleyen=5 doluluk=1/5
+[   8.7347]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[   8.7347]   Kurtarma: C1 vazgeçiriliyor; kilitlerini bırakacak.
+[   8.7848] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   8.7848]   Döngüsel bekleme: C2 -[B kilidi]-> C6 -[A kilidi]-> C2
+[   8.7848]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   8.7848]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   8.7848]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   8.7848]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   8.7848]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   8.7848]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   8.7848]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   8.7848]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   8.7848]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   8.7848]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   8.7848]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   8.7848]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   8.7848]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[   8.7848]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[   8.7848]   Kurtarma: C6 vazgeçiriliyor; kilitlerini bırakacak.
+[   8.8339] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   8.8339]   Döngüsel bekleme: C2 -[B kilidi]-> C5 -[A kilidi]-> C2
+[   8.8339]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   8.8339]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   8.8340]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   8.8340]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   8.8340]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   8.8340]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   8.8340]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[   8.8340]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   8.8341]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   8.8341]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   8.8341]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   8.8341]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   8.8341]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[   8.8341]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=1/5
+[   8.8341]   Kurtarma: C5 vazgeçiriliyor; kilitlerini bırakacak.
+[   8.8796] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   8.8796]   Döngüsel bekleme: C2 -[B kilidi]-> C3 -[A kilidi]-> C2
+[   8.8796]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   8.8796]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   8.8796]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   8.8796]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   8.8796]   Bloke: C3    bekliyor: A (kilidi)  tutuyor: B
+[   8.8796]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   8.8796]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   8.8796]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[   8.8796]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   8.8796]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   8.8796]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   8.8796]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   8.8796]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[   8.8796]   Çekişme: B sahibi=C3 bekleyen=6 doluluk=1/5
+[   8.8796]   Kurtarma: C3 vazgeçiriliyor; kilitlerini bırakacak.
+[   8.9297] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[   8.9297]   Döngüsel bekleme: C2 -[B kilidi]-> C6 -[A kilidi]-> C2
+[   8.9297]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[   8.9297]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[   8.9297]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[   8.9297]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[   8.9297]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[   8.9297]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[   8.9297]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[   8.9297]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[   8.9297]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[   8.9297]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[   8.9297]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[   8.9297]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[   8.9297]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[   8.9297]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[   8.9297]   Kurtarma: C2 vazgeçiriliyor; kilitlerini bırakacak.
+[  10.6592] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  10.6592]   Döngüsel bekleme: C2 -[B kilidi]-> C3 -[A kilidi]-> C2
+[  10.6592]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  10.6592]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  10.6592]   Bloke: C3    bekliyor: A (kilidi)  tutuyor: B
+[  10.6592]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  10.6592]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  10.6592]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  10.6592]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  10.6592]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  10.6592]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  10.6592]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  10.6592]   Çekişme: A sahibi=C2 bekleyen=4 doluluk=1/5
+[  10.6592]   Çekişme: B sahibi=C3 bekleyen=6 doluluk=1/5
+[  10.6592]   Kurtarma: C3 vazgeçiriliyor; kilitlerini bırakacak.
+[  10.7046] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  10.7046]   Döngüsel bekleme: C2 -[B kilidi]-> C8 -[A kilidi]-> C2
+[  10.7046]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  10.7046]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  10.7046]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  10.7046]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  10.7047]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  10.7047]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  10.7047]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  10.7047]   Bloke: C8    bekliyor: A (kilidi)  tutuyor: B
+[  10.7047]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  10.7048]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  10.7048]   Çekişme: A sahibi=C2 bekleyen=4 doluluk=1/5
+[  10.7048]   Çekişme: B sahibi=C8 bekleyen=6 doluluk=1/5
+[  10.7048]   Kurtarma: C8 vazgeçiriliyor; kilitlerini bırakacak.
+[  10.7546] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  10.7546]   Döngüsel bekleme: C2 -[B kilidi]-> C4 -[A kilidi]-> C2
+[  10.7546]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  10.7546]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  10.7546]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  10.7546]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  10.7546]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  10.7546]   Bloke: C4    bekliyor: A (kilidi)  tutuyor: B
+[  10.7546]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  10.7546]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  10.7546]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  10.7546]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  10.7546]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  10.7546]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  10.7546]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[  10.7546]   Çekişme: B sahibi=C4 bekleyen=6 doluluk=1/5
+[  10.7546]   Kurtarma: C4 vazgeçiriliyor; kilitlerini bırakacak.
+[  10.8046] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  10.8046]   Döngüsel bekleme: C2 -[B kilidi]-> C7 -[A kilidi]-> C2
+[  10.8046]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  10.8046]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  10.8046]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  10.8046]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  10.8046]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  10.8046]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  10.8046]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  10.8046]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  10.8046]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[  10.8046]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  10.8046]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  10.8046]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  10.8046]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[  10.8046]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[  10.8046]   Kurtarma: C7 vazgeçiriliyor; kilitlerini bırakacak.
+[  10.8547] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  10.8547]   Döngüsel bekleme: C1 -[B kilidi]-> C8 -[A kilidi]-> C1
+[  10.8547]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  10.8548]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  10.8548]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  10.8548]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  10.8548]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  10.8548]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  10.8548]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  10.8548]   Bloke: C8    bekliyor: A (kilidi)  tutuyor: B
+[  10.8548]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  10.8548]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  10.8548]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[  10.8548]   Çekişme: B sahibi=C8 bekleyen=6 doluluk=2/5
+[  10.8548]   Kurtarma: C8 vazgeçiriliyor; kilitlerini bırakacak.
+[  10.9048] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  10.9048]   Döngüsel bekleme: C1 -[B kilidi]-> C6 -[A kilidi]-> C1
+[  10.9048]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  10.9048]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  10.9048]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  10.9048]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  10.9048]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  10.9049]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[  10.9049]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  10.9049]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  10.9049]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  10.9049]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  10.9049]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[  10.9049]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=2/5
+[  10.9049]   Kurtarma: C1 vazgeçiriliyor; kilitlerini bırakacak.
+[  10.9550] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  10.9550]   Döngüsel bekleme: C2 -[B kilidi]-> C4 -[A kilidi]-> C2
+[  10.9550]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  10.9550]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  10.9550]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  10.9550]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  10.9550]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  10.9550]   Bloke: C4    bekliyor: A (kilidi)  tutuyor: B
+[  10.9550]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  10.9550]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  10.9550]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  10.9550]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  10.9550]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  10.9550]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  10.9550]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[  10.9550]   Çekişme: B sahibi=C4 bekleyen=6 doluluk=1/5
+[  10.9550]   Kurtarma: C4 vazgeçiriliyor; kilitlerini bırakacak.
+[  11.0051] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  11.0051]   Döngüsel bekleme: C2 -[B kilidi]-> C7 -[A kilidi]-> C2
+[  11.0052]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  11.0052]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  11.0052]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  11.0052]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  11.0052]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  11.0052]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  11.0052]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  11.0052]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  11.0052]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[  11.0052]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  11.0052]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  11.0052]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  11.0052]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[  11.0052]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[  11.0052]   Kurtarma: C7 vazgeçiriliyor; kilitlerini bırakacak.
+[  11.0553] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  11.0553]   Döngüsel bekleme: C2 -[B kilidi]-> C6 -[A kilidi]-> C2
+[  11.0553]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  11.0553]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  11.0553]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  11.0553]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  11.0553]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  11.0553]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  11.0553]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  11.0553]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[  11.0553]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  11.0553]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  11.0553]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  11.0553]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  11.0553]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[  11.0553]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[  11.0553]   Kurtarma: C6 vazgeçiriliyor; kilitlerini bırakacak.
+[  11.1025] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  11.1025]   Döngüsel bekleme: C2 -[B kilidi]-> C8 -[A kilidi]-> C2
+[  11.1025]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  11.1025]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  11.1025]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  11.1025]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  11.1025]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  11.1025]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  11.1026]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  11.1026]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  11.1026]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  11.1026]   Bloke: C8    bekliyor: A (kilidi)  tutuyor: B
+[  11.1026]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  11.1026]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  11.1026]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[  11.1026]   Çekişme: B sahibi=C8 bekleyen=6 doluluk=1/5
+[  11.1026]   Kurtarma: C8 vazgeçiriliyor; kilitlerini bırakacak.
+[  11.1527] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  11.1527]   Döngüsel bekleme: C1 -[B kilidi]-> C3 -[A kilidi]-> C1
+[  11.1527]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  11.1528]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  11.1528]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  11.1528]   Bloke: C3    bekliyor: A (kilidi)  tutuyor: B
+[  11.1528]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  11.1528]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  11.1528]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  11.1528]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  11.1528]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  11.1528]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  11.1528]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  11.1528]   Çekişme: A sahibi=C1 bekleyen=5 doluluk=1/5
+[  11.1528]   Çekişme: B sahibi=C3 bekleyen=6 doluluk=2/5
+[  11.1528]   Kurtarma: C1 vazgeçiriliyor; kilitlerini bırakacak.
+[  11.2029] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  11.2029]   Döngüsel bekleme: C2 -[B kilidi]-> C4 -[A kilidi]-> C2
+[  11.2029]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  11.2029]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  11.2029]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  11.2029]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  11.2029]   Bloke: C4    bekliyor: A (kilidi)  tutuyor: B
+[  11.2029]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  11.2029]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  11.2029]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  11.2029]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  11.2029]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  11.2029]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  11.2029]   Çekişme: A sahibi=C2 bekleyen=5 doluluk=1/5
+[  11.2029]   Çekişme: B sahibi=C4 bekleyen=6 doluluk=1/5
+[  11.2029]   Kurtarma: C4 vazgeçiriliyor; kilitlerini bırakacak.
+[  11.2530] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  11.2530]   Döngüsel bekleme: C2 -[B kilidi]-> C8 -[A kilidi]-> C2
+[  11.2530]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  11.2530]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  11.2530]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  11.2530]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  11.2530]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  11.2530]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  11.2530]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  11.2530]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  11.2530]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  11.2530]   Bloke: C8    bekliyor: A (kilidi)  tutuyor: B
+[  11.2530]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  11.2530]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  11.2531]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[  11.2531]   Çekişme: B sahibi=C8 bekleyen=6 doluluk=1/5
+[  11.2531]   Kurtarma: C8 vazgeçiriliyor; kilitlerini bırakacak.
+[  11.3032] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  11.3032]   Döngüsel bekleme: C2 -[B kilidi]-> C7 -[A kilidi]-> C2
+[  11.3032]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  11.3032]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  11.3032]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  11.3032]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  11.3032]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  11.3032]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  11.3032]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  11.3032]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  11.3032]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[  11.3032]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  11.3032]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  11.3032]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  11.3032]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[  11.3032]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[  11.3032]   Kurtarma: C2 vazgeçiriliyor; kilitlerini bırakacak.
+[  11.3498] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  11.3498]   Döngüsel bekleme: C2 -[B kilidi]-> C5 -[A kilidi]-> C2
+[  11.3498]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  11.3498]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  11.3498]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  11.3498]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  11.3498]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[  11.3498]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  11.3498]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  11.3498]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  11.3498]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  11.3499]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  11.3499]   Çekişme: A sahibi=C2 bekleyen=4 doluluk=1/5
+[  11.3499]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=1/5
+[  11.3499]   Kurtarma: C5 vazgeçiriliyor; kilitlerini bırakacak.
+[  11.4661] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  11.4661]   Döngüsel bekleme: C1 -[B kilidi]-> C7 -[A kilidi]-> C1
+[  11.4661]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  11.4661]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  11.4661]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  11.4661]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  11.4661]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  11.4661]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  11.4661]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[  11.4661]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  11.4661]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  11.4661]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  11.4661]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[  11.4661]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[  11.4661]   Kurtarma: C7 vazgeçiriliyor; kilitlerini bırakacak.
+[  11.5412] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  11.5412]   Döngüsel bekleme: C1 -[B kilidi]-> C6 -[A kilidi]-> C1
+[  11.5412]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  11.5412]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  11.5412]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  11.5412]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  11.5412]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  11.5412]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  11.5412]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  11.5412]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[  11.5412]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  11.5412]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  11.5412]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  11.5412]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  11.5412]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[  11.5412]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[  11.5412]   Kurtarma: C6 vazgeçiriliyor; kilitlerini bırakacak.
+[  11.5913] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  11.5913]   Döngüsel bekleme: C1 -[B kilidi]-> C3 -[A kilidi]-> C1
+[  11.5913]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  11.5913]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  11.5914]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  11.5914]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  11.5914]   Bloke: C3    bekliyor: A (kilidi)  tutuyor: B
+[  11.5914]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  11.5914]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  11.5914]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  11.5914]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  11.5914]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  11.5915]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  11.5915]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  11.5915]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[  11.5915]   Çekişme: B sahibi=C3 bekleyen=6 doluluk=1/5
+[  11.5915]   Kurtarma: C3 vazgeçiriliyor; kilitlerini bırakacak.
+[  11.6379] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  11.6379]   Döngüsel bekleme: C1 -[B kilidi]-> C7 -[A kilidi]-> C1
+[  11.6379]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  11.6379]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  11.6380]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  11.6380]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  11.6380]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  11.6380]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  11.6380]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  11.6380]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  11.6380]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[  11.6380]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  11.6380]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  11.6380]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  11.6380]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[  11.6380]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[  11.6380]   Kurtarma: C1 vazgeçiriliyor; kilitlerini bırakacak.
+[  11.7789] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  11.7789]   Döngüsel bekleme: C1 -[B kilidi]-> C4 -[A kilidi]-> C1
+[  11.7789]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  11.7789]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  11.7789]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  11.7789]   Bloke: C4    bekliyor: A (kilidi)  tutuyor: B
+[  11.7789]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  11.7789]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  11.7789]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  11.7789]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  11.7789]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  11.7789]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  11.7790]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[  11.7790]   Çekişme: B sahibi=C4 bekleyen=6 doluluk=1/5
+[  11.7790]   Kurtarma: C4 vazgeçiriliyor; kilitlerini bırakacak.
+[  11.8285] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  11.8286]   Döngüsel bekleme: C1 -[B kilidi]-> C8 -[A kilidi]-> C1
+[  11.8286]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  11.8286]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  11.8286]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  11.8286]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  11.8286]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  11.8286]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  11.8286]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  11.8286]   Bloke: C8    bekliyor: A (kilidi)  tutuyor: B
+[  11.8286]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  11.8286]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  11.8286]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[  11.8286]   Çekişme: B sahibi=C8 bekleyen=6 doluluk=1/5
+[  11.8286]   Kurtarma: C8 vazgeçiriliyor; kilitlerini bırakacak.
+[  11.8787] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  11.8787]   Döngüsel bekleme: C1 -[B kilidi]-> C5 -[A kilidi]-> C1
+[  11.8787]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  11.8787]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  11.8787]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  11.8787]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  11.8787]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  11.8787]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  11.8787]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[  11.8787]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  11.8787]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  11.8787]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  11.8787]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  11.8787]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  11.8787]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[  11.8787]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=1/5
+[  11.8787]   Kurtarma: C5 vazgeçiriliyor; kilitlerini bırakacak.
+[  11.9288] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  11.9288]   Döngüsel bekleme: C1 -[B kilidi]-> C8 -[A kilidi]-> C1
+[  11.9288]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  11.9288]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  11.9288]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  11.9288]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  11.9288]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  11.9289]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  11.9289]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  11.9289]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  11.9289]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  11.9289]   Bloke: C8    bekliyor: A (kilidi)  tutuyor: B
+[  11.9289]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  11.9289]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  11.9289]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[  11.9289]   Çekişme: B sahibi=C8 bekleyen=6 doluluk=1/5
+[  11.9289]   Kurtarma: C8 vazgeçiriliyor; kilitlerini bırakacak.
+[  11.9789] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  11.9789]   Döngüsel bekleme: C1 -[B kilidi]-> C4 -[A kilidi]-> C1
+[  11.9789]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  11.9790]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  11.9790]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  11.9790]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  11.9790]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  11.9790]   Bloke: C4    bekliyor: A (kilidi)  tutuyor: B
+[  11.9791]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  11.9791]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  11.9791]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  11.9791]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  11.9791]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  11.9791]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  11.9791]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[  11.9791]   Çekişme: B sahibi=C4 bekleyen=6 doluluk=1/5
+[  11.9791]   Kurtarma: C4 vazgeçiriliyor; kilitlerini bırakacak.
+[  12.0291] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  12.0291]   Döngüsel bekleme: C1 -[B kilidi]-> C6 -[A kilidi]-> C1
+[  12.0291]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  12.0291]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  12.0291]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  12.0291]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  12.0291]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  12.0292]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  12.0292]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  12.0292]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[  12.0292]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  12.0292]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  12.0292]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  12.0292]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  12.0292]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[  12.0292]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[  12.0292]   Kurtarma: C6 vazgeçiriliyor; kilitlerini bırakacak.
+[  12.0772] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  12.0772]   Döngüsel bekleme: C1 -[B kilidi]-> C3 -[A kilidi]-> C1
+[  12.0772]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  12.0772]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  12.0772]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  12.0772]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  12.0772]   Bloke: C3    bekliyor: A (kilidi)  tutuyor: B
+[  12.0772]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  12.0772]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  12.0773]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  12.0773]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  12.0773]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  12.0773]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  12.0773]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  12.0773]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[  12.0773]   Çekişme: B sahibi=C3 bekleyen=6 doluluk=1/5
+[  12.0773]   Kurtarma: C3 vazgeçiriliyor; kilitlerini bırakacak.
+[  12.1268] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  12.1269]   Döngüsel bekleme: C1 -[B kilidi]-> C5 -[A kilidi]-> C1
+[  12.1269]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  12.1269]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  12.1269]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  12.1269]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  12.1269]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  12.1269]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  12.1269]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[  12.1269]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  12.1269]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  12.1270]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  12.1270]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  12.1270]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  12.1270]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[  12.1270]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=1/5
+[  12.1270]   Kurtarma: C5 vazgeçiriliyor; kilitlerini bırakacak.
+[  12.1771] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  12.1771]   Döngüsel bekleme: C1 -[B kilidi]-> C4 -[A kilidi]-> C1
+[  12.1771]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  12.1771]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  12.1771]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  12.1771]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  12.1771]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  12.1771]   Bloke: C4    bekliyor: A (kilidi)  tutuyor: B
+[  12.1772]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  12.1772]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  12.1772]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  12.1772]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  12.1772]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  12.1772]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  12.1772]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[  12.1772]   Çekişme: B sahibi=C4 bekleyen=6 doluluk=1/5
+[  12.1772]   Kurtarma: C4 vazgeçiriliyor; kilitlerini bırakacak.
+[  12.2273] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  12.2273]   Döngüsel bekleme: C1 -[B kilidi]-> C7 -[A kilidi]-> C1
+[  12.2273]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  12.2273]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  12.2273]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  12.2273]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  12.2273]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  12.2273]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  12.2273]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  12.2273]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  12.2273]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[  12.2273]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  12.2273]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  12.2273]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  12.2273]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[  12.2273]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[  12.2273]   Kurtarma: C7 vazgeçiriliyor; kilitlerini bırakacak.
+[  12.2774] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  12.2774]   Döngüsel bekleme: C2 -[B kilidi]-> C4 -[A kilidi]-> C2
+[  12.2774]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  12.2774]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  12.2774]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  12.2774]   Bloke: C4    bekliyor: A (kilidi)  tutuyor: B
+[  12.2774]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  12.2774]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  12.2774]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  12.2774]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  12.2774]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  12.2774]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  12.2774]   Çekişme: A sahibi=C2 bekleyen=4 doluluk=1/5
+[  12.2774]   Çekişme: B sahibi=C4 bekleyen=6 doluluk=1/5
+[  12.2774]   Kurtarma: C2 vazgeçiriliyor; kilitlerini bırakacak.
+[  14.3577] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  14.3577]   Döngüsel bekleme: C2 -[B kilidi]-> C7 -[A kilidi]-> C2
+[  14.3577]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  14.3577]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  14.3577]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  14.3577]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  14.3577]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  14.3577]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  14.3578]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[  14.3578]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  14.3578]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  14.3578]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  14.3578]   Çekişme: A sahibi=C2 bekleyen=4 doluluk=1/5
+[  14.3578]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[  14.3578]   Kurtarma: C2 vazgeçiriliyor; kilitlerini bırakacak.
+[  14.6731] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  14.6731]   Döngüsel bekleme: C1 -[B kilidi]-> C5 -[A kilidi]-> C1
+[  14.6731]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  14.6732]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  14.6732]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  14.6732]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  14.6732]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[  14.6732]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  14.6732]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  14.6732]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  14.6732]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  14.6732]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  14.6732]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[  14.6732]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=1/5
+[  14.6732]   Kurtarma: C1 vazgeçiriliyor; kilitlerini bırakacak.
+[  14.9834] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  14.9834]   Döngüsel bekleme: C2 -[B kilidi]-> C5 -[A kilidi]-> C2
+[  14.9834]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  14.9834]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  14.9834]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  14.9834]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  14.9834]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[  14.9834]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  14.9834]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  14.9834]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  14.9835]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  14.9835]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  14.9835]   Çekişme: A sahibi=C2 bekleyen=4 doluluk=1/5
+[  14.9835]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=1/5
+[  14.9835]   Kurtarma: C5 vazgeçiriliyor; kilitlerini bırakacak.
+[  15.0335] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  15.0335]   Döngüsel bekleme: C2 -[B kilidi]-> C7 -[A kilidi]-> C2
+[  15.0335]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  15.0335]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  15.0335]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  15.0335]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  15.0335]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  15.0336]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  15.0336]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[  15.0336]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  15.0336]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  15.0336]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  15.0336]   Çekişme: A sahibi=C2 bekleyen=4 doluluk=1/5
+[  15.0336]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[  15.0336]   Kurtarma: C7 vazgeçiriliyor; kilitlerini bırakacak.
+[  15.0836] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  15.0837]   Döngüsel bekleme: C2 -[B kilidi]-> C4 -[A kilidi]-> C2
+[  15.0837]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  15.0837]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  15.0837]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  15.0837]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  15.0838]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  15.0838]   Bloke: C4    bekliyor: A (kilidi)  tutuyor: B
+[  15.0838]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  15.0838]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  15.0838]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  15.0838]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  15.0838]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  15.0838]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  15.0838]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[  15.0838]   Çekişme: B sahibi=C4 bekleyen=6 doluluk=1/5
+[  15.0838]   Kurtarma: C4 vazgeçiriliyor; kilitlerini bırakacak.
+[  15.1319] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  15.1319]   Döngüsel bekleme: C2 -[B kilidi]-> C5 -[A kilidi]-> C2
+[  15.1319]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  15.1319]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  15.1319]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  15.1319]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  15.1319]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  15.1319]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  15.1319]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[  15.1319]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  15.1319]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  15.1319]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  15.1319]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  15.1319]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  15.1320]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[  15.1320]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=1/5
+[  15.1320]   Kurtarma: C2 vazgeçiriliyor; kilitlerini bırakacak.
+[  16.9374] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  16.9374]   Döngüsel bekleme: C1 -[B kilidi]-> C4 -[A kilidi]-> C1
+[  16.9374]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  16.9374]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  16.9374]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  16.9374]   Bloke: C4    bekliyor: A (kilidi)  tutuyor: B
+[  16.9374]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  16.9374]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  16.9374]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  16.9374]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  16.9375]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  16.9375]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  16.9375]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[  16.9375]   Çekişme: B sahibi=C4 bekleyen=6 doluluk=1/5
+[  16.9375]   Kurtarma: C1 vazgeçiriliyor; kilitlerini bırakacak.
+[  17.8808] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  17.8808]   Döngüsel bekleme: C1 -[B kilidi]-> C6 -[A kilidi]-> C1
+[  17.8808]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  17.8809]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  17.8809]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  17.8809]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  17.8809]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  17.8809]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[  17.8809]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  17.8809]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  17.8809]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  17.8809]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  17.8809]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[  17.8809]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[  17.8809]   Kurtarma: C6 vazgeçiriliyor; kilitlerini bırakacak.
+[  17.9247] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  17.9247]   Döngüsel bekleme: C1 -[B kilidi]-> C7 -[A kilidi]-> C1
+[  17.9247]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  17.9247]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  17.9248]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  17.9248]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  17.9248]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  17.9248]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  17.9248]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[  17.9248]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  17.9248]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  17.9248]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  17.9248]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[  17.9248]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[  17.9248]   Kurtarma: C7 vazgeçiriliyor; kilitlerini bırakacak.
+[  18.0930] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  18.0930]   Döngüsel bekleme: C2 -[B kilidi]-> C7 -[A kilidi]-> C2
+[  18.0930]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  18.0931]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  18.0931]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  18.0931]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  18.0931]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  18.0931]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  18.0931]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[  18.0931]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  18.0931]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  18.0931]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  18.0931]   Çekişme: A sahibi=C2 bekleyen=4 doluluk=1/5
+[  18.0931]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[  18.0931]   Kurtarma: C2 vazgeçiriliyor; kilitlerini bırakacak.
+[  19.7561] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  19.7561]   Döngüsel bekleme: C2 -[B kilidi]-> C8 -[A kilidi]-> C2
+[  19.7561]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  19.7561]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  19.7561]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  19.7561]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  19.7561]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  19.7561]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  19.7561]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  19.7561]   Bloke: C8    bekliyor: A (kilidi)  tutuyor: B
+[  19.7561]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  19.7561]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  19.7561]   Çekişme: A sahibi=C2 bekleyen=4 doluluk=1/5
+[  19.7561]   Çekişme: B sahibi=C8 bekleyen=6 doluluk=1/5
+[  19.7561]   Kurtarma: C8 vazgeçiriliyor; kilitlerini bırakacak.
+[  19.8553] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  19.8553]   Döngüsel bekleme: C2 -[B kilidi]-> C5 -[A kilidi]-> C2
+[  19.8553]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  19.8553]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  19.8553]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  19.8553]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  19.8553]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  19.8553]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  19.8553]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[  19.8553]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  19.8553]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  19.8553]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  19.8553]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  19.8553]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  19.8553]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[  19.8553]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=1/5
+[  19.8553]   Kurtarma: C5 vazgeçiriliyor; kilitlerini bırakacak.
+[  19.9049] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  19.9049]   Döngüsel bekleme: C2 -[B kilidi]-> C6 -[A kilidi]-> C2
+[  19.9049]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  19.9049]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  19.9049]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  19.9049]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  19.9049]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  19.9049]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  19.9049]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  19.9049]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[  19.9049]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  19.9049]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  19.9049]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  19.9049]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  19.9049]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[  19.9049]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[  19.9049]   Kurtarma: C6 vazgeçiriliyor; kilitlerini bırakacak.
+[  19.9536] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  19.9536]   Döngüsel bekleme: C2 -[B kilidi]-> C8 -[A kilidi]-> C2
+[  19.9536]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  19.9536]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  19.9536]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  19.9536]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  19.9536]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  19.9537]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  19.9537]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  19.9537]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  19.9537]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  19.9537]   Bloke: C8    bekliyor: A (kilidi)  tutuyor: B
+[  19.9537]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  19.9537]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  19.9537]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[  19.9537]   Çekişme: B sahibi=C8 bekleyen=6 doluluk=1/5
+[  19.9537]   Kurtarma: C8 vazgeçiriliyor; kilitlerini bırakacak.
+[  19.9975] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  19.9975]   Döngüsel bekleme: C2 -[B kilidi]-> C7 -[A kilidi]-> C2
+[  19.9975]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  19.9975]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  19.9975]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  19.9975]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  19.9975]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  19.9976]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  19.9976]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  19.9976]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  19.9976]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[  19.9976]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  19.9976]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  19.9976]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  19.9976]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[  19.9976]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[  19.9976]   Kurtarma: C7 vazgeçiriliyor; kilitlerini bırakacak.
+[  20.0475] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  20.0475]   Döngüsel bekleme: C2 -[B kilidi]-> C6 -[A kilidi]-> C2
+[  20.0475]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  20.0475]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  20.0475]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  20.0475]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  20.0475]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  20.0475]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  20.0475]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  20.0475]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[  20.0475]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  20.0475]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  20.0475]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  20.0475]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  20.0475]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[  20.0475]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[  20.0475]   Kurtarma: C6 vazgeçiriliyor; kilitlerini bırakacak.
+[  20.0901] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  20.0901]   Döngüsel bekleme: C2 -[B kilidi]-> C8 -[A kilidi]-> C2
+[  20.0901]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  20.0901]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  20.0901]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  20.0901]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  20.0901]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  20.0901]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  20.0902]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  20.0902]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  20.0902]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  20.0902]   Bloke: C8    bekliyor: A (kilidi)  tutuyor: B
+[  20.0902]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  20.0902]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  20.0902]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[  20.0902]   Çekişme: B sahibi=C8 bekleyen=6 doluluk=1/5
+[  20.0902]   Kurtarma: C8 vazgeçiriliyor; kilitlerini bırakacak.
+[  20.1392] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  20.1392]   Döngüsel bekleme: C2 -[B kilidi]-> C4 -[A kilidi]-> C2
+[  20.1392]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  20.1392]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  20.1392]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  20.1392]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  20.1393]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  20.1393]   Bloke: C4    bekliyor: A (kilidi)  tutuyor: B
+[  20.1393]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  20.1393]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  20.1393]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  20.1393]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  20.1393]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  20.1393]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  20.1393]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[  20.1393]   Çekişme: B sahibi=C4 bekleyen=6 doluluk=1/5
+[  20.1394]   Kurtarma: C4 vazgeçiriliyor; kilitlerini bırakacak.
+[  20.1892] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  20.1892]   Döngüsel bekleme: C1 -[B kilidi]-> C5 -[A kilidi]-> C1
+[  20.1892]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  20.1892]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  20.1892]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  20.1892]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  20.1892]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[  20.1892]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  20.1892]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  20.1892]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  20.1892]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  20.1892]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  20.1892]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[  20.1892]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=1/5
+[  20.1892]   Kurtarma: C1 vazgeçiriliyor; kilitlerini bırakacak.
+[  20.2366] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  20.2366]   Döngüsel bekleme: C2 -[B kilidi]-> C5 -[A kilidi]-> C2
+[  20.2366]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  20.2366]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  20.2366]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  20.2366]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  20.2366]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[  20.2366]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  20.2366]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  20.2366]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  20.2366]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  20.2366]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  20.2366]   Çekişme: A sahibi=C2 bekleyen=4 doluluk=1/5
+[  20.2366]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=1/5
+[  20.2366]   Kurtarma: C5 vazgeçiriliyor; kilitlerini bırakacak.
+[  20.2867] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  20.2867]   Döngüsel bekleme: C2 -[B kilidi]-> C7 -[A kilidi]-> C2
+[  20.2867]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  20.2867]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  20.2867]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  20.2868]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  20.2868]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  20.2868]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  20.2868]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  20.2868]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  20.2868]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[  20.2868]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  20.2868]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  20.2868]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  20.2868]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[  20.2868]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[  20.2869]   Kurtarma: C2 vazgeçiriliyor; kilitlerini bırakacak.
+[  20.3329] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  20.3329]   Döngüsel bekleme: C1 -[B kilidi]-> C7 -[A kilidi]-> C1
+[  20.3329]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  20.3329]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  20.3329]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  20.3329]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  20.3329]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  20.3329]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  20.3329]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  20.3329]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[  20.3330]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  20.3330]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  20.3330]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  20.3330]   Çekişme: A sahibi=C1 bekleyen=5 doluluk=1/5
+[  20.3330]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[  20.3330]   Kurtarma: C1 vazgeçiriliyor; kilitlerini bırakacak.
+[  54.9973] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  54.9974]   Döngüsel bekleme: C2 -[B kilidi]-> C8 -[A kilidi]-> C2
+[  54.9974]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  54.9974]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  54.9974]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  54.9974]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  54.9974]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  54.9974]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  54.9974]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  54.9974]   Bloke: C8    bekliyor: A (kilidi)  tutuyor: B
+[  54.9974]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  54.9974]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  54.9974]   Çekişme: A sahibi=C2 bekleyen=4 doluluk=1/5
+[  54.9974]   Çekişme: B sahibi=C8 bekleyen=6 doluluk=1/5
+[  54.9974]   Kurtarma: C8 vazgeçiriliyor; kilitlerini bırakacak.
+[  55.0453] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  55.0453]   Döngüsel bekleme: C2 -[B kilidi]-> C5 -[A kilidi]-> C2
+[  55.0453]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  55.0453]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  55.0453]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  55.0453]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  55.0453]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[  55.0453]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  55.0453]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  55.0453]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  55.0453]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  55.0453]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  55.0453]   Çekişme: A sahibi=C2 bekleyen=4 doluluk=1/5
+[  55.0453]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=1/5
+[  55.0453]   Kurtarma: C5 vazgeçiriliyor; kilitlerini bırakacak.
+[  55.0906] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  55.0906]   Döngüsel bekleme: C1 -[B kilidi]-> C4 -[A kilidi]-> C1
+[  55.0906]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  55.0906]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  55.0906]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  55.0906]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  55.0906]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  55.0906]   Bloke: C4    bekliyor: A (kilidi)  tutuyor: B
+[  55.0906]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  55.0906]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  55.0906]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  55.0906]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  55.0906]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  55.0906]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  55.0906]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[  55.0906]   Çekişme: B sahibi=C4 bekleyen=6 doluluk=1/5
+[  55.0906]   Kurtarma: C4 vazgeçiriliyor; kilitlerini bırakacak.
+[  55.1405] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  55.1405]   Döngüsel bekleme: C1 -[B kilidi]-> C3 -[A kilidi]-> C1
+[  55.1405]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  55.1405]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  55.1405]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  55.1405]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  55.1405]   Bloke: C3    bekliyor: A (kilidi)  tutuyor: B
+[  55.1405]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  55.1405]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  55.1405]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  55.1405]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  55.1405]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  55.1405]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  55.1405]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  55.1406]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[  55.1406]   Çekişme: B sahibi=C3 bekleyen=6 doluluk=1/5
+[  55.1406]   Kurtarma: C3 vazgeçiriliyor; kilitlerini bırakacak.
+[  55.1906] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  55.1906]   Döngüsel bekleme: C1 -[B kilidi]-> C8 -[A kilidi]-> C1
+[  55.1906]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  55.1906]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  55.1908]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  55.1908]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  55.1908]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  55.1908]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  55.1908]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  55.1908]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  55.1908]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  55.1908]   Bloke: C8    bekliyor: A (kilidi)  tutuyor: B
+[  55.1908]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  55.1908]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  55.1908]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[  55.1908]   Çekişme: B sahibi=C8 bekleyen=6 doluluk=1/5
+[  55.1908]   Kurtarma: C8 vazgeçiriliyor; kilitlerini bırakacak.
+[  55.2358] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  55.2358]   Döngüsel bekleme: C1 -[B kilidi]-> C7 -[A kilidi]-> C1
+[  55.2358]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  55.2358]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  55.2358]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  55.2358]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  55.2358]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  55.2358]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  55.2358]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  55.2358]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  55.2358]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[  55.2358]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  55.2358]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  55.2358]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  55.2358]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[  55.2358]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[  55.2358]   Kurtarma: C7 vazgeçiriliyor; kilitlerini bırakacak.
+[  55.2814] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  55.2814]   Döngüsel bekleme: C1 -[B kilidi]-> C4 -[A kilidi]-> C1
+[  55.2814]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  55.2814]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  55.2814]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  55.2814]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  55.2814]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  55.2814]   Bloke: C4    bekliyor: A (kilidi)  tutuyor: B
+[  55.2814]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  55.2815]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  55.2815]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  55.2815]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  55.2815]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  55.2815]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  55.2815]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[  55.2815]   Çekişme: B sahibi=C4 bekleyen=6 doluluk=1/5
+[  55.2815]   Kurtarma: C4 vazgeçiriliyor; kilitlerini bırakacak.
+[  55.3305] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  55.3305]   Döngüsel bekleme: C1 -[B kilidi]-> C8 -[A kilidi]-> C1
+[  55.3305]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  55.3305]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  55.3305]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  55.3305]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  55.3305]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  55.3305]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  55.3305]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  55.3305]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  55.3306]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  55.3306]   Bloke: C8    bekliyor: A (kilidi)  tutuyor: B
+[  55.3306]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  55.3306]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  55.3306]   Çekişme: A sahibi=C1 bekleyen=6 doluluk=1/5
+[  55.3306]   Çekişme: B sahibi=C8 bekleyen=6 doluluk=1/5
+[  55.3306]   Kurtarma: C1 vazgeçiriliyor; kilitlerini bırakacak.
+[  55.4922] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  55.4922]   Döngüsel bekleme: C1 -[B kilidi]-> C5 -[A kilidi]-> C1
+[  55.4922]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  55.4922]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  55.4922]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  55.4922]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  55.4922]   Bloke: C5    bekliyor: A (kilidi)  tutuyor: B
+[  55.4922]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  55.4922]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  55.4922]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  55.4922]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  55.4922]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  55.4922]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[  55.4922]   Çekişme: B sahibi=C5 bekleyen=6 doluluk=1/5
+[  55.4922]   Kurtarma: C5 vazgeçiriliyor; kilitlerini bırakacak.
+[  55.5356] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  55.5356]   Döngüsel bekleme: C1 -[B kilidi]-> C6 -[A kilidi]-> C1
+[  55.5356]   Bloke: C1    bekliyor: B (kilidi)  tutuyor: A
+[  55.5356]   Bloke: C2    bekliyor: A (kilidi)  tutuyor: -
+[  55.5356]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  55.5356]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  55.5356]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  55.5356]   Bloke: C6    bekliyor: A (kilidi)  tutuyor: B
+[  55.5356]   Bloke: C7    bekliyor: B (kilidi)  tutuyor: -
+[  55.5356]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  55.5356]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  55.5356]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  55.5356]   Çekişme: A sahibi=C1 bekleyen=4 doluluk=1/5
+[  55.5356]   Çekişme: B sahibi=C6 bekleyen=6 doluluk=1/5
+[  55.5356]   Kurtarma: C6 vazgeçiriliyor; kilitlerini bırakacak.
+[  55.5812] *** KİLİTLENME (DEADLOCK) ALGILANDI ***
+[  55.5812]   Döngüsel bekleme: C2 -[B kilidi]-> C7 -[A kilidi]-> C2
+[  55.5812]   Bloke: P1    bekliyor: A (kilidi)  tutuyor: -
+[  55.5812]   Bloke: P2    bekliyor: A (kilidi)  tutuyor: -
+[  55.5812]   Bloke: C1    bekliyor: A (kilidi)  tutuyor: -
+[  55.5812]   Bloke: C2    bekliyor: B (kilidi)  tutuyor: A
+[  55.5812]   Bloke: C3    bekliyor: B (kilidi)  tutuyor: -
+[  55.5812]   Bloke: C4    bekliyor: B (kilidi)  tutuyor: -
+[  55.5812]   Bloke: C5    bekliyor: B (kilidi)  tutuyor: -
+[  55.5812]   Bloke: C6    bekliyor: B (kilidi)  tutuyor: -
+[  55.5812]   Bloke: C7    bekliyor: A (kilidi)  tutuyor: B
+[  55.5812]   Bloke: C8    bekliyor: B (kilidi)  tutuyor: -
+[  55.5812]   Bloke: C9    bekliyor: A (kilidi)  tutuyor: -
+[  55.5812]   Bloke: C10   bekliyor: A (kilidi)  tutuyor: -
+[  55.5812]   Çekişme: A sahibi=C2 bekleyen=6 doluluk=1/5
+[  55.5812]   Çekişme: B sahibi=C7 bekleyen=6 doluluk=1/5
+[  55.5812]   Kurtarma: C2 vazgeçiriliyor; kilitlerini bırakacak.
+[  60.0532] =============== PERFORMANS ÖZETİ: deney5b_icice.txt ===============
+[  60.0533] Süre: 60.01 sn
+[  60.0533] İplik  üretti tüketti  bloke#   kilit(ms)    dolu(ms)    boş(ms) kurban
+[  60.0533] P1         537        0      36     4151.3        0.0        0.0      0
+[  60.0533] P2         543        0      60     3568.4        0.0        0.0      0
+[  60.0533] C1         394      394    1392     6791.1        0.0    47775.4     18
+[  60.0533] C2         404      404    1376     6751.4        0.0    47699.9     18
+[  60.0533] C3         128      128    1423     7381.0        0.0    50781.6     14
+[  60.0533] C4         122      122    1422     7385.7        0.0    50857.8     17
+[  60.0533] C5         134      134    1402     7329.2        0.0    50728.6     18
+[  60.0533] C6         140      140    1415     7281.4        0.0    50712.9     17
+[  60.0533] C7         130      130    1392     7313.0        0.0    50818.7     17
+[  60.0533] C8         144      144    1392     7334.3        0.0    50629.9     17
+[  60.0534] C9           0      555    2282     7538.6        0.0    45732.0      0
+[  60.0534] C10          0      525    2278     7515.2        0.0    46138.9      0
+[  60.0535] Tampon   eklenen   alınan  ort.bekl.(ms)    ort.doluluk çekişme%
+[  60.0535] A          1878     1878         5.035      0.16/5      36.93
+[  60.0535] B           798      798        10.850      0.14/5      63.93
+[  60.0535] Üretilen (üreticiler)      : 1080
+[  60.0535] Tamamlanan (saf tüketici)  : 1080
+[  60.0535] Verim                      : 18.00 öğe/sn
+[  60.0535] Aktarma hızı               : 44.60 öğe/sn
+[  60.0535] Ort. öğe bekleme süresi    : 6.769 ms
+[  60.0535] Ort. bloke süresi/iplik    : 47684.7 ms (sürenin %79.5'i)
+[  60.0535] Bloke olma sayısı          : 15870
+[  60.0535] CPU kullanımı              : 0.76 sn (%1.3)
+[  60.0535] Kilitlenme sayısı          : 136 (135.99 /dk), kurtarma: 136
+[  60.0535] İlk kilitlenme             : 0.268 sn
+[  60.0535] Tutarlılık denetimi        : BAŞARILI (eklenen 2676 - alınan 2676 = kalan 0; atılan 0)
